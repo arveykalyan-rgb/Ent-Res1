@@ -1,0 +1,17 @@
+[
+  { "_id": "doc_101", "customer_name": "Jonathon Smith", "contact": { "email": "john.smith@google.com", "phone": "1-555-019-2834" }, "employment": { "company": "Google", "city": "New York" } },
+  { "_id": "doc_102", "customer_name": "John Smith", "contact": { "email": "john.smith@google.com" }, "employment": { "company": "Google", "city": "NY" } },
+  { "_id": "doc_103", "customer_name": "marsha lee", "contact": { "email": "m.lee@techcorp.io", "phone": "(555) 019-8822" }, "employment": { "company": "TechCorp", "city": "San Francisco" } },
+  { "_id": "doc_104", "customer_name": " ALICE WANG ", "contact": { "email": "alice.wang@startup.cn", "phone": "+1 555-014-9988" }, "employment": { "company": "StartUp Inc", "city": "Beijing" } },
+  { "_id": "doc_105", "customer_name": "Marsha Lee", "contact": { "email": "marsha.lee@techcorp.io", "phone": "5550198822" }, "employment": { "company": "Tech Corp", "city": "SF" } },
+  { "_id": "doc_106", "customer_name": "Robert 'Bob' Chen", "contact": { "email": "bob.chen@innovate.org" }, "employment": { "company": "Innovate Ltd", "city": "Seattle" } },
+  { "_id": "doc_107", "customer_name": "jon smith", "contact": { "email": "jsmith@google.com", "phone": "555-019-2834" }, "employment": { "company": "Google Inc.", "city": "N.Y.C." } },
+  { "_id": "doc_108", "customer_name": "AliceWang", "contact": { "email": "alice.wang@startup.cn", "phone": "555-014-9988" }, "employment": { "city": "Beijing" } },
+  { "_id": "doc_109", "customer_name": "Robert Chen", "contact": { "email": "bchen@innovate.org", "phone": "555-012-3344" }, "employment": { "company": "Innovate", "city": "Seattle" } },
+  { "_id": "doc_110", "customer_name": " M. Lee", "contact": { "email": "m.lee@techcorp.io", "phone": "555-019-8822" }, "employment": { "company": "TechCorp", "city": "San Francisco" } },
+  { "_id": "doc_111", "customer_name": "Jonathan Smith", "contact": { "email": "john.smith@google.com", "phone": "5550192834" }, "employment": { "company": "Google" } },
+  { "_id": "doc_112", "customer_name": "Bob Chen", "contact": { "email": "bob.chen@innovate.org", "phone": "555-012-3344" }, "employment": { "company": "Innovate Ltd", "city": "Seattle" } },
+  { "_id": "doc_113", "customer_name": "Alice W.", "contact": { "email": "allie.w@startup.cn" }, "employment": { "company": "StartUp", "city": "Beijing" } },
+  { "_id": "doc_114", "customer_name": "Jon Smith", "contact": { "phone": "1-555-019-2834" }, "employment": { "company": "Google", "city": "New York" } },
+  { "_id": "doc_115", "customer_name": "Robert C.", "contact": { "email": "bob.chen@innovate.org", "phone": "555-012-3344" }, "employment": { "company": "Innovate", "city": "Seatlte" } }
+]
