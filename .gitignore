@@ -150,6 +150,7 @@ coverage*.info
 # Visual Studio code coverage results
 *.coverage
 *.coveragexml
+/.vs/*
 
 # NCrunch
 _NCrunch_*

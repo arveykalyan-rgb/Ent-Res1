@@ -15,7 +15,7 @@ def run_entity_resolution():
     connection = sqlite3.connect(DB_FILE)
     cursor = connection.cursor()
 
-    # 1. Gather data from all three tables we created
+    # 1. Gather data from all three tables we created updated
     cursor.execute("SELECT name, email, phone, company, 'dbms' FROM DBMS")
     dbms_data = cursor.fetchall()
 
